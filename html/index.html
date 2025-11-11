@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página Accesible - FESC</title>
+  <link rel="stylesheet" href="/styles.css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header role="banner">
+    <h1>Sitio Web Accesible FESC</h1>
+  </header>
+
+  <nav role="navigation" aria-label="Navegación principal">
+    <ul>
+      <li><a href="#" aria-current="page">Inicio</a></li>
+      <li><a href="#">Programas</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main role="main" id="main">
+    <section>
+      <h2>Bienvenida</h2>
+      <p>La FESC promueve la accesibilidad y la inclusión en todos sus entornos digitales.</p>
+      <h3>Nuestra Misión</h3>
+      <p>Garantizar que todos los usuarios, independientemente de sus capacidades, puedan acceder a nuestros contenidos y servicios.</p>
+    </section>
+
+    <section>
+      <h2>Organigrama Institucional</h2>
+      <figure>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300'%3E%3Crect fill='%23e9ecef' width='600' height='300'/%3E%3Ctext x='300' y='150' text-anchor='middle' font-family='Arial' font-size='20' fill='%23666'%3EOrganigrama FESC%3C/text%3E%3C/svg%3E" 
+             alt="Organigrama de la Fundación de Estudios Superiores Comfanorte mostrando la estructura jerárquica con Rectoría en la cima, seguida de tres vicerrectorías: Académica, Administrativa y de Investigación, y sus respectivos departamentos subordinados" 
+             aria-describedby="org-desc">
+        <figcaption id="org-desc">
+          Estructura jerárquica con Rectoría, tres vicerrectorías (Académica, Administrativa e Investigación) y departamentos especializados.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Horario del Curso</h2>
+      <h3>Accesibilidad y Usabilidad Web</h3>
+      <table>
+        <caption>Horario Semanal - Accesibilidad y Usabilidad</caption>
+        <thead>
+          <tr>
+            <th scope="col">Día</th>
+            <th scope="col">Hora</th>
+            <th scope="col">Aula</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Lunes</th>
+            <td>18:00 - 20:00</td>
+            <td>S1-A101</td>
+          </tr>
+          <tr>
+            <th scope="row">Miércoles</th>
+            <td>18:00 - 20:00</td>
+            <td>S1-A101</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Formulario de Contacto</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="nombre">Nombre completo <span aria-label="campo requerido">*</span></label>
+          <input type="text" id="nombre" name="nombre" required aria-required="true" placeholder="Ej: Juan Pérez">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico <span aria-label="campo requerido">*</span></label>
+          <input type="email" id="email" name="email" required aria-required="true" aria-describedby="email-help email-error" placeholder="ejemplo@correo.com">
+          <span id="email-help" class="help-text">Formato: ejemplo@correo.com</span>
+          <span id="email-error" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje <span aria-label="campo requerido">*</span></label>
+          <textarea id="mensaje" name="mensaje" rows="4" required aria-required="true" placeholder="Escribe tu mensaje aquí..."></textarea>
+        </div>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>© 2025 FESC | 
+      <a href="#" download aria-label="Descargar programa académico en formato PDF, tamaño 2.5 megabytes">
+        Descargar programa académico (PDF)
+      </a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

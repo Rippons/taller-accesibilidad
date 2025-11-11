@@ -1,0 +1,281 @@
+:root {
+  --color-background: #fff;
+  --color-text: #000;
+  --color-primary: #cc0000;
+  --color-primary-dark: #e60606da;
+  --font-size-base: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+  font-size: var(--font-size-base);
+}
+
+header, nav, main, footer {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: var(--color-primary);
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  background-color: #f4f4f4;
+  border-bottom: 2px solid #ccc;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--color-primary);
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+nav a:hover, nav a:focus {
+  background-color: #e0e0e0;
+}
+
+nav a[aria-current="page"] {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-primary);
+  color: #fff;
+  padding: 8px 16px;
+  z-index: 100;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+section {
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+h2 {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 0.5rem;
+}
+
+figure {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background-color: #e9ecef;
+  min-height: 200px;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #555;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  font-size: 1.1em;
+}
+
+form {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+label span[aria-label] {
+  color: #d32f2f;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+.help-text {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+#email-error {
+  color: #d32f2f;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+button {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+button:hover, button:focus {
+  background-color: var(--color-primary-dark);
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1.5rem;
+}
+
+footer a {
+  color: #e60606da;
+  text-decoration: underline;
+}
+
+/* ===== ACCESIBILIDAD ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #fff;
+    --color-background: #121212;
+  }
+
+  section {
+    background-color: #1e1e1e;
+  }
+
+  nav {
+    background-color: #2a2a2a;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+:focus {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+:focus-visible {
+  box-shadow: 0 0 0 4px rgba(238, 1, 1, 0.25);
+}
+
+body.font-small {
+  --font-size-base: 14px;
+}
+
+body.font-medium {
+  --font-size-base: 16px;
+}
+
+body.font-large {
+  --font-size-base: 20px;
+}
+
+body.contrast-high {
+  --color-background: #000;
+  --color-text: #fff;
+  --color-primary: #ffff00;
+}
+
+body.contrast-high section {
+  background-color: #000;
+  border: 2px solid #fff;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
